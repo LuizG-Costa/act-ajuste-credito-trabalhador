@@ -1,4 +1,4 @@
-# 🛠️ Normalizador JSON — Crédito ao Trabalhador
+# 🛠️ ACT — Ajuste de Crédito ao Trabalhador
 
 > *Versão de portfólio anonimizada (sem ativos visuais proprietários).*
 
@@ -36,9 +36,9 @@ Arquivos JSON gerados por sistemas ou planilhas frequentemente perdem **zeros à
 Não exige dependências externas além do Python 3 com Tkinter:
 
 ```bash
-git clone https://github.com/LuizG-Costa/json-credit-normalizer.git
-cd json-credit-normalizer
-python normalizador_json.py
+git clone https://github.com/LuizG-Costa/act-ajuste-credito-trabalhador.git
+cd act-ajuste-credito-trabalhador
+python ACT.py
 ```
 
 ---

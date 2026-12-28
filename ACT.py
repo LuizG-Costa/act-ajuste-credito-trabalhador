@@ -15,7 +15,7 @@ CORES = {
 FONTE_PADRAO = ("Segoe UI", 10)
 FONTE_TITULO = ("Segoe UI", 11, "bold")
 
-TITULO_APP = "Normalizador JSON — Crédito ao Trabalhador"
+TITULO_APP = "ACT - AJUSTE DE CREDITO AO TRABALHADOR"
 
 def zfill_if_short(value, size):
     s = str(value)
@@ -66,7 +66,7 @@ janela.configure(bg=CORES["fundo"])
 
 lbl_header = tk.Label(
     janela,
-    text="Normalizador JSON — Crédito ao Trabalhador",
+    text="ACT — Ajuste de Crédito ao Trabalhador",
     bg=CORES["fundo"],
     fg=CORES["texto"],
     font=("Segoe UI", 14, "bold")
